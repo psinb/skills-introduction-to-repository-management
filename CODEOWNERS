@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @psinb
+/src/backend/database.py      @psinb
+/src/backend/routers/auth.py  @psinb
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @psinb
